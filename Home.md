@@ -1,7 +1,7 @@
 > [!NOTE]
 > this page is unfinished
 
-# smallvec v2
+# smallvec v2
 
 ## original specification
 
