@@ -2,7 +2,7 @@
 
 ## original specification
 
-the [original specification](https://github.com/servo/rust-smallvec/issues/183) was written long ago by Matt, all of which is already implemented except for the allocator API (on [#387](https://github.com/servo/rust-smallvec/pull/387)).
+the [original specification](https://github.com/servo/rust-smallvec/issues/183) was written long ago by [Matt](https://github.com/mbrubeck), all of which is already implemented except for the allocator API (on [#387](https://github.com/servo/rust-smallvec/pull/387)).
 
 > These are changes that weren't ready in time for 1.0 ([#73](https://github.com/servo/rust-smallvec/issues/73)).
 > 
@@ -21,3 +21,12 @@ the [original specification](https://github.com/servo/rust-smallvec/issues/183) 
 > Breaking API changes:
 > 
 > * [x]  Fix variance of `SmallVec<[T; N]>` over `T` ([SmallVec<[T; N]> is invariant over T #146](https://github.com/servo/rust-smallvec/issues/146))?[x]  Remove the deprecated `ExtendFromSlice` trait.[x]  Remove unused `&self` parameter from `inline_size` method.[x]  Deprecate the `write` feature and add a `std` feature instead ([Implement `std::error::Error` for `CollectionAllocErr` #355](https://github.com/servo/rust-smallvec/issues/355), [feat: replace `write` feature with `std` feature #356](https://github.com/servo/rust-smallvec/pull/356)).[x]  Remove the non-standard `insert_many` method ([Deprecate insert_many (and add splice?) #255](https://github.com/servo/rust-smallvec/issues/255))?
+
+## major changes
+
+- [ ] allocator API
+- [X] const generics type signature
+- [ ] removal of macros
+- [ ] better const fn support
+- [X] specialization
+- [ ] vec parity API
