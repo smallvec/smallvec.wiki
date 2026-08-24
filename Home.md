@@ -24,9 +24,11 @@ the [original specification](https://github.com/servo/rust-smallvec/issues/183) 
 
 ## major changes
 
+major changes v2 will introduce
+
 - [ ] allocator API
 - [X] const generics type signature
-- [ ] removal of macros
+- [ ] removal of unnecessary macros
 - [ ] better const fn support
 - [X] specialization
 - [ ] vec parity API
