@@ -1,1 +1,0 @@
-for the current status of v2, see its [tracking issue](https://github.com/servo/rust-smallvec/issues/425)
