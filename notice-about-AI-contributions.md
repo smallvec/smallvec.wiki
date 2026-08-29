@@ -44,4 +44,6 @@ it means:
 
 as a maintainer, I'm here to review code and make the codebase better. a part of it is also knowing that I'm not going to be here forever so of course I'm teaching people on the way with patience how to actually manage a codebase like this (and I'm not any genius)
 
+the reason why we as human beings tend to want validation and corrections from AI is literally the same mechanism that wants you to learn from someone who's better at a skill, except that people come to AI because it has infinite patience and is nonjudgmental and validating. except AI doesn't actually know shit
+
 so once this stops being a life priority for me there's someone that will replace my role and do it effectively and properly without me having to leave responsibility to a void and hope someone arises
