@@ -42,7 +42,7 @@ it means:
 - bad code is better than AI slop
 - nonsense code that you genuinely thought was better actually isn't after review is better than AI making its own stuff
 
-as a maintainer, I'm here to review code and make the codebase better. a part of it is also knowing that I'm not going to be here forever so of course I'm teaching people on the way with patience how to actually manage a codebase like this (and I'm not any genius)
+as a maintainer, I'm here to review code and make the codebase better. a part of it is also knowing that I'm not going to be here forever so of course I'm teaching people on the way with patience how to actually manage a codebase like this (and I'm not any genius, many of the guys at servo know way more than I do)
 
 the reason why we as human beings tend to want validation and corrections from AI is literally the same mechanism that wants you to learn from someone who's better at a skill, except that people come to AI because it has infinite patience and is nonjudgmental and validating. except AI doesn't actually know shit. that's literally how humanity has worked for 180k+ years, and if we got this sort of validation and confirmation of our skills from elsewhere we wouldn't need to ask chatgpt at 1am whether this PR description is good and it telling you that you're never enough (that's the business model, it keeps you returning) and you should do it in some other way instead
 
