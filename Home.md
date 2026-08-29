@@ -1,4 +1,4 @@
-if this is your first time contributing, please read the [notice on AI contributions](https://github.com/servo/rust-smallvec/wiki/notice-on-AI-contributions) and [how to use smallbot]
+if this is your first time contributing, please read the [notice on AI contributions](https://github.com/servo/rust-smallvec/wiki/notice-on-AI-contributions) and [how to use smallbot](https://github.com/servo/rust-smallvec/wiki/how-to-use-smallbot!)
 
 here are all pages:
 - [notice on AI contributions](https://github.com/servo/rust-smallvec/wiki/notice-on-AI-contributions)
