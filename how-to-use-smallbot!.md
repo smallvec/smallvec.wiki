@@ -8,6 +8,8 @@ smallbot! {command goes here}
 
 and that's it. nothing else
 
+you can use it whenever you want to claim issues
+
 here's what it can do
 
 | command | what it does |
