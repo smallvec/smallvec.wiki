@@ -1,0 +1,1 @@
+this is a simple guide on how to use `smallbot!`
