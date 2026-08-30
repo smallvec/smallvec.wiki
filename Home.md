@@ -9,4 +9,5 @@ here are all pages:
 - [how to use smallbot!](https://github.com/servo/rust-smallvec/wiki/how-to-use-smallbot!)
 - [notice on AI contributions](https://github.com/servo/rust-smallvec/wiki/notice-on-AI-contributions)
 - [release frequency](https://github.com/servo/rust-smallvec/wiki/release-frequency)
+- [repository organization](https://github.com/servo/rust-smallvec/wiki/repository-organization)
 - [v2 spec](https://github.com/servo/rust-smallvec/wiki/v2-spec)
