@@ -3,7 +3,7 @@
 > 
 > https://book.servo.org/contributing/getting-started.html#ai-contributions
 
-if this is your first time contributing, please read [how to use smallbot!](https://github.com/servo/rust-smallvec/wiki/how-to-use-smallbot!)
+if this is your first time contributing, please read [how to use smallbot!](https://github.com/servo/rust-smallvec/wiki/how-to-use-smallbot!) and about the [repository organization](https://github.com/servo/rust-smallvec/wiki/repository-organization)
 
 here are all pages:
 - [how to use smallbot!](https://github.com/servo/rust-smallvec/wiki/how-to-use-smallbot!)
