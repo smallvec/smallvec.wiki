@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> remember that AI contributions are not allowed in any @servo repository
+> remember that AI contributions are not allowed in any [@servo](https://github.com/servo) repository
 > 
 > https://book.servo.org/contributing/getting-started.html#ai-contributions
 
