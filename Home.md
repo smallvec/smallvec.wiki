@@ -1,4 +1,9 @@
-if this is your first time contributing, please read the [notice on AI contributions](https://github.com/servo/rust-smallvec/wiki/notice-on-AI-contributions) and [how to use smallbot!](https://github.com/servo/rust-smallvec/wiki/how-to-use-smallbot!)
+> [!IMPORTANT]
+> remember that AI contributions are not allowed in any @servo repository
+> 
+> https://book.servo.org/contributing/getting-started.html#ai-contributions
+
+if this is your first time contributing, please read [how to use smallbot!](https://github.com/servo/rust-smallvec/wiki/how-to-use-smallbot!)
 
 here are all pages:
 - [how to use smallbot!](https://github.com/servo/rust-smallvec/wiki/how-to-use-smallbot!)
