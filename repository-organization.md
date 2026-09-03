@@ -49,10 +49,7 @@ tests are split into what they actually test:
 
 ## source
 
-as of 30/08/2026 at 22:00 UTC, there are three files:
-- `borsh.rs` => implementations regarding the implementations of Borsh for smallvec
-- `rawsmallvec.rs` => incomplete file containing the `RawSmallVec` union
-- `lib.rs` => everything else. yeah
+see diagram above
 
 ## fuzzing
 
