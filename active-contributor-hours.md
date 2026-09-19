@@ -7,3 +7,5 @@ there seems to be two groups:
 when creating an issue, it is a good idea to publish it right before these periods start so it is more likely that these kinds of contributors find them
 
 of course, it does not apply to already-stablished contributors
+
+the amount of open issues that seems to peak contribution is ~30, and fairly skewed towards recently open
