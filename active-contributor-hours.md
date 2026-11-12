@@ -16,3 +16,5 @@ issues that tend to be well received:
 - "implementation details are left for the contributor to decide"
 - "help wanted" but not "good first issue" = some good contributor may take it
 - small changes attract one-time contributors
+
+also: goodfirstissue.org can help. index the org there
